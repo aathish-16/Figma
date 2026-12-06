@@ -1,6 +1,16 @@
-# Fieldwork Design Day — Django event registration
+# Ex08 — Event Registration Web Application
 
-A Django-based event registration site with a responsive landing page, registration form, confirmation page, and SQLite-backed admin listing.
+Design and develop an event registration website inspired by the Figma design. The Django app provides an event landing page, registration form, confirmation screen, SQLite persistence, and an admin listing of participants.
+
+## Figma design process
+
+1. Use frames to represent the home, registration, and confirmation screens.
+2. Add column grids for consistent spacing and alignment.
+3. Add shapes, text, buttons, and icons.
+4. Use Auto Layout for flexible, responsive designs.
+5. Define reusable color, text, and effect styles.
+6. Name layers logically and group related elements.
+7. Link frames to represent navigation and interactions.
 
 ## Run locally (Windows PowerShell)
 
@@ -8,7 +18,6 @@ A Django-based event registration site with a responsive landing page, registrat
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python manage.py makemigrations events
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
@@ -18,4 +27,4 @@ If PowerShell prevents environment activation, run `Set-ExecutionPolicy -Scope P
 
 Open `http://127.0.0.1:8000/` for the event site and `http://127.0.0.1:8000/admin/` to manage registrations.
 
-The event details shown on the pages are sample content. Change the templates to use the real event date, time, and location before publishing. The included secret key and development settings are for local use only; configure secure settings and a private secret key before deployment.
+The displayed event date and location are sample content; update the templates with the real event details before use. The included Django settings are for local development only. Configure a private secret key and secure production settings before deployment.
