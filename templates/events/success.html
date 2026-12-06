@@ -1,0 +1,19 @@
+{% extends "events/base.html" %}
+
+{% block title %}You're registered · Fieldwork Design Day{% endblock %}
+
+{% block content %}
+<section class="success-page">
+    <div class="success-card">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <small>YOU'RE ON THE LIST</small>
+        <h1>You're in,<br><span>{{ name }}</span>!</h1>
+        <p>Your registration for Fieldwork Design Day has been received. We look forward to seeing you there.</p>
+        <div class="success-details">
+            <div><small>DATE</small><h2>20 December 2026</h2></div>
+            <div><small>TIME</small><h2>9:30 AM onwards</h2></div>
+        </div>
+        <a class="button" href="{% url 'home' %}">Back to home ↗</a>
+    </div>
+</section>
+{% endblock %}

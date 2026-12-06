@@ -1,0 +1,45 @@
+{% extends "events/base.html" %}
+
+{% block content %}
+<section id="home" class="page">
+    <div class="hero">
+        <div class="hero-content">
+            <p class="tag">A ONE-DAY CREATIVE EXPERIENCE</p>
+            <h1>Fieldwork<br><span>Design Day</span></h1>
+            <p class="description">
+                A day to explore ideas, learn by doing, and connect with people who love creating what's next.
+            </p>
+            <a class="button" href="{% url 'register' %}">Reserve your spot ↗</a>
+            <div class="details">
+                <div><h2>20 DEC</h2><small>2026 · SUNDAY</small></div>
+                <div><h2>09:30 AM</h2><small>ONWARDS</small></div>
+                <div><h2>CHENNAI</h2><small>INDIA</small></div>
+            </div>
+        </div>
+        <div class="design-box" aria-label="Think, make, share design illustration">
+            <div class="circle"><span class="star" aria-hidden="true">✳</span><p>MAKE</p><p>THINGS</p></div>
+            <span class="top-text">THINK / MAKE / SHARE</span>
+            <span class="bottom-text">DESIGN WITH PURPOSE — 2026</span>
+        </div>
+    </div>
+
+    <section id="about" class="about">
+        <div><small>01 — THE EXPERIENCE</small><h2>Good ideas deserve<br>a place to grow.</h2></div>
+        <p>Meet curious minds, take part in hands-on sessions, and turn fresh perspectives into something meaningful.</p>
+    </section>
+
+    <section id="schedule" class="schedule">
+        <div><small>02 — WHAT TO EXPECT</small><h2>One day.<br>Many possibilities.</h2></div>
+        <div class="schedule-list">
+            <p><span>09:30</span> Welcome &amp; introductions</p>
+            <p><span>11:00</span> Creative workshops</p>
+            <p><span>14:00</span> Ideas to action</p>
+        </div>
+    </section>
+
+    <section class="bottom">
+        <div><small>JOIN THE EXPERIENCE</small><h2>Be part of<br>what's next.</h2></div>
+        <a class="button button-light" href="{% url 'register' %}">Register for the event ↗</a>
+    </section>
+</section>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "events/base.html" %}
+
+{% block title %}Register · Fieldwork Design Day{% endblock %}
+
+{% block content %}
+<section class="register-layout">
+    <div class="register-info">
+        <small>FIELDWORK DESIGN DAY · 2026</small>
+        <h1>Ready to<br><span>join us?</span></h1>
+        <p>Save your place at a day filled with fresh ideas, creative energy, and good people.</p>
+        <div class="event-info">
+            <h2>▦ 20 December 2026</h2>
+            <p>Sunday · 9:30 AM onwards</p>
+        </div>
+        <a class="back-link" href="{% url 'home' %}">← Back to event</a>
+    </div>
+
+    <div class="form-card">
+        <small>YOUR DETAILS</small>
+        <h2>Registration form</h2>
+        <p>Fill in your details below to reserve your spot.</p>
+        <form method="post" id="registrationForm" novalidate>
+            {% csrf_token %}
+            {% if form.non_field_errors %}
+                <div class="error-summary" role="alert">{{ form.non_field_errors }}</div>
+            {% endif %}
+            {% for field in form %}
+                <div class="form-field">
+                    <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+                    {{ field }}
+                    {% for error in field.errors %}
+                        <p class="field-error" role="alert">{{ error }}</p>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+            <p id="clientError" class="field-error" role="alert" aria-live="polite"></p>
+            <button type="submit">Complete registration ↗</button>
+            <p class="privacy">Your details will only be used for event registration.</p>
+        </form>
+    </div>
+</section>
+{% endblock %}
